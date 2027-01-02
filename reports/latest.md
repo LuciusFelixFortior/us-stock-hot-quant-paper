@@ -1,7 +1,7 @@
 # US Stock Hot Quant Paper 美股热门量化模拟盘 $5,000
 
-- Updated (UTC): 2027-01-02T10:13:16+00:00 | Runs: 42 | Inception: 2026-12-23T13:25:09.565205+00:00
-- Equity **$4,907.93** | P&L $-92.07 (-1.84%) | Cash $3,279.90 | Trades this run 0
+- Updated (UTC): 2027-01-02T16:53:50+00:00 | Runs: 43 | Inception: 2026-12-23T13:25:09.565205+00:00
+- Equity **$4,907.92** | P&L $-92.08 (-1.84%) | Cash $3,279.90 | Trades this run 0
 - Targets: NVDA -7%, MSFT -7%, META +25%, AVGO +25%
 
 | Symbol | Price | Debate score | Trend | Momentum | Value | Risk | Regime | Target |
